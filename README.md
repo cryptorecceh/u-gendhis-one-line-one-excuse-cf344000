@@ -1,8 +1,8 @@
 # One Line, One Excuse
 
-[![make.fun bounty](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
-[![Rank](https://img.shields.io/badge/rank-open-blue)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
-[![Reward $2](https://img.shields.io/badge/reward-%242%20USDC-green)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
+[![make.fun · u-gendhis-one-line-one-excuse-cf344000](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![rank](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/cryptorecceh/u-gendhis-one-line-one-excuse-cf344000/rank.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![reward](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/cryptorecceh/u-gendhis-one-line-one-excuse-cf344000/reward.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
 
 One funny, believable excuse for why a game studio delayed its biggest game again, in a single sentence.
 
